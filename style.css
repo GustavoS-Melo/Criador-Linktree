@@ -1,0 +1,101 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f4f9;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.editor {
+    width: 40%;
+    padding: 40px;
+    background: white;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+}
+
+.preview-section {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e0e0e0;
+}
+
+/* O Simulador de Celular */
+.phone-mockup {
+    width: 320px;
+    height: 600px;
+    background: #000;
+    border-radius: 40px;
+    border: 8px solid #333;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    overflow-y: auto;
+    transition: background 0.3s;
+}
+
+.link-button {
+    display: block;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid white;
+    color: white;
+    padding: 12px;
+    margin: 10px 0;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+/* Estilo para o container de cada campo */
+.input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+/* Estilo para inputs e textarea */
+.input-group input[type="text"],
+.input-group textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    outline: none;
+}
+
+/* Efeito ao clicar no campo */
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #8384f8;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* Botão de Adicionar */
+#add-link {
+    width: 100%;
+    padding: 14px;
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#add-link:hover {
+    background-color: #4f46e5;
+}
