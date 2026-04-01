@@ -8,6 +8,7 @@ const phonePreview = document.querySelector('#phone-preview');
 
 const previewName = document.querySelector('#preview-name');
 const previewBio = document.querySelector('#preview-bio');
+const previewLinks = document.querySelector('#preview-links');
 
 inputName.addEventListener('input', () =>{
     if (inputName.value === ''){
@@ -30,5 +31,9 @@ inputBgColor.addEventListener('input', () =>{
 });
 
 btnLink.addEventListener('click', () =>{
-    console.log('clique')
+    const newLink = document.createElement('a');
+    newLink.classList.add('link-button')
+    newLink.textContent = 'Link criado';
+    previewLinks.appendChild(newLink);
+
 });
