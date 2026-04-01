@@ -4,8 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Criador de Linktree</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <main class="container">
+        <section class="editor">
+            <h2>Personalize seu Linktree</h2>
+            
+            <div class="input-group">
+                <label>Nome do Perfil:</label>
+                <input type="text" id="input-name" placeholder="Ex: Gustavo Silva">
+            </div>
+
+            <div class="input-group">
+                <label>Bio:</label>
+                <textarea id="input-bio" placeholder="Ex: Desenvolvedor Python & Web"></textarea>
+            </div>
+
+            <div class="input-group">
+                <label>Cor de Fundo:</label>
+                <input type="color" id="input-bg-color" value="#000000">
+            </div>
+
+            <button id="add-link"> + Adicionar Novo Link</button>
+            <div id="links-container"></div>
+        </section>
+
+        <section class="preview-section">
+            <div class="phone-mockup" id="phone-preview">
+                <div class="profile-header">
+                    <div class="avatar-circle"></div>
+                    <h1 id="preview-name">Seu Nome</h1>
+                    <p id="preview-bio">Sua bio aparecerá aqui...</p>
+                </div>
+                <div id="preview-links">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
